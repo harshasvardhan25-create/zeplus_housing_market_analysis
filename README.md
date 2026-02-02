@@ -103,47 +103,6 @@ Correlation heatmap between numerical variables
 
 Price comparison across suburbs and regions
 
-📁 Project Structure
-melbourne-housing-eda/
-│
-├── data/
-│   └── Melbourne_housing_FULL.csv
-│
-├── notebooks/
-│   └── melbourne_housing_eda.ipynb
-│
-├── images/
-│   └── visualizations/
-│
-├── README.md
-└── requirements.txt
-
-▶️ How to Run the Project
-
-Clone the repository:
-
-git clone https://github.com/your-username/melbourne-housing-eda.git
-
-
-Navigate to the project folder:
-
-cd melbourne-housing-eda
-
-
-Install required libraries:
-
-pip install -r requirements.txt
-
-
-Launch Jupyter Notebook:
-
-jupyter notebook
-
-
-Open and run:
-
-melbourne_housing_eda.ipynb
-
 📌 Key Insights
 
 Property prices are highly influenced by location and distance from the CBD
@@ -165,7 +124,3 @@ Perform feature engineering and selection
 Add interactive visualizations
 
 Analyze price trends over time
-
-📬 Contact
-
-For questions, feedback, or collaboration opportunities, feel free to reach out.
